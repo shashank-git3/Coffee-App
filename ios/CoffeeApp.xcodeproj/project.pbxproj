@@ -11,6 +11,64 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		35FC22E739EF4391AF519C12 /* app_icons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 993ECD0B041E48529D9045D5 /* app_icons.ttf */; };
+		3F07593E76E440038A740396 /* Poppins-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DC2D8ABE778D41C3807490E4 /* Poppins-Black.ttf */; };
+		0E52C1F716D6423D9CABAA34 /* Poppins-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C4A097800FD14E71A5002387 /* Poppins-Bold.ttf */; };
+		B60ED0F62C794E9ABF6641C7 /* Poppins-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9D00FEC33F8F460D9FCE45A1 /* Poppins-ExtraBold.ttf */; };
+		B9484A72BE294E369BAD7FFE /* Poppins-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ACA2F09DFB2245C993D0551A /* Poppins-ExtraLight.ttf */; };
+		419FBEBEFCFB44B899800A16 /* Poppins-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 570FF867405D4E94B1788531 /* Poppins-Light.ttf */; };
+		D8937F2EBF6D419E910B8BA3 /* Poppins-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 519000268C9D421A8CA0AA78 /* Poppins-Medium.ttf */; };
+		293B1B832F084D7A8ADBFBFE /* Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 57C3C09FE85B4F2399AC7712 /* Poppins-Regular.ttf */; };
+		171FF95ABB4E4738ABAE5280 /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3D1943B9F67B4A2793906F66 /* Poppins-SemiBold.ttf */; };
+		1808220C7C13491E8DFF57AA /* Poppins-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BF9EE58E84F04694B21D7A1E /* Poppins-Thin.ttf */; };
+		07B947E14DC541BBAA8A005E /* amazonpay.png in Resources */ = {isa = PBXBuildFile; fileRef = 38B57AED539146C696F95900 /* amazonpay.png */; };
+		D167786E337A4017B50AB6DA /* applepay.png in Resources */ = {isa = PBXBuildFile; fileRef = 9F26FC9714E44EB0B2C6D063 /* applepay.png */; };
+		F520342D014A4AC495BC5D60 /* avatar.png in Resources */ = {isa = PBXBuildFile; fileRef = AB97E4ACFC23415CBA6EF702 /* avatar.png */; };
+		5023202AD60B49C79984EC8D /* gpay.png in Resources */ = {isa = PBXBuildFile; fileRef = 857DDF1008B543D8BC69A129 /* gpay.png */; };
+		68B8468479CA4D73BA829404 /* americano_pic_1_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 196E1D25516349AF8F623121 /* americano_pic_1_portrait.png */; };
+		F4C5180EA1274D9E89981395 /* americano_pic_2_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = F27F319F65EC43D0A2C7F3D3 /* americano_pic_2_portrait.png */; };
+		ED4A3EB4506E44C3838D5983 /* americano_pic_3_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 224F9A71ED87429F980ACD81 /* americano_pic_3_portrait.png */; };
+		61A1771037834377875C8D30 /* americano_pic_1_square.png in Resources */ = {isa = PBXBuildFile; fileRef = CB2445B33E80417A941CDD02 /* americano_pic_1_square.png */; };
+		0C2DD1979A3345A4BAC08CAE /* americano_pic_2_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 645B28615BB14DD79DDF95BB /* americano_pic_2_square.png */; };
+		5CA977C8747D441DA60F0B3A /* americano_pic_3_square.png in Resources */ = {isa = PBXBuildFile; fileRef = E999223B30CF465BB1E9B7AE /* americano_pic_3_square.png */; };
+		6C61CA4802B14343BA3DAA9A /* arabica_coffee_beans_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = F0890B0B4DBD4B3098DB3C6F /* arabica_coffee_beans_portrait.png */; };
+		160B767914AD4716AB2EE2A8 /* arabica_coffee_beans_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F4BF329622E4285938F6E30 /* arabica_coffee_beans_square.png */; };
+		1E8ACC5042084C869CC5F03F /* black_coffee_pic_1_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = F97D486CDEBD4D9D98410842 /* black_coffee_pic_1_portrait.png */; };
+		131DAD3C5CFC443496576DCC /* black_coffee_pic_2_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 5C8B2EA243B34A869C75C380 /* black_coffee_pic_2_portrait.png */; };
+		349CA25C332442C1B9D3E653 /* black_coffee_pic_3_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = D1B933FC24FC443F8F361E4C /* black_coffee_pic_3_portrait.png */; };
+		80587C4184C1410C8C66D048 /* black_coffee_pic_1_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 06A6F433B85644D3A0405B7D /* black_coffee_pic_1_square.png */; };
+		87354554B39A4A5F9AC04C88 /* black_coffee_pic_2_square.png in Resources */ = {isa = PBXBuildFile; fileRef = BA368D9881F146A5B983463D /* black_coffee_pic_2_square.png */; };
+		D78C3A5B7523417FA2772817 /* black_coffee_pic_3_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 626816FF88BA443FA463C08D /* black_coffee_pic_3_square.png */; };
+		E446A7F240234DD385BB275D /* cappuccino_pic_1_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 3F0AC1CB39AD4F04997731F4 /* cappuccino_pic_1_portrait.png */; };
+		74ED5FBF6BB0446794C53994 /* cappuccino_pic_2_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = FC3DCFFECFCD45B797CB8652 /* cappuccino_pic_2_portrait.png */; };
+		7C6EEB24B65349ED8F355E45 /* cappuccino_pic_3_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 9985DB6E9BFE4B66B2AC4800 /* cappuccino_pic_3_portrait.png */; };
+		EAA951ED672B48B6924D6957 /* cappuccino_pic_1_square.png in Resources */ = {isa = PBXBuildFile; fileRef = D3FC88C95F914452BC4757E7 /* cappuccino_pic_1_square.png */; };
+		CC29C3168A9242EABC2171AB /* cappuccino_pic_2_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 72366C90A2704F1FB89E1CBD /* cappuccino_pic_2_square.png */; };
+		3D560EF30DC84DDF81EF849B /* cappuccino_pic_3_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C6D9E3DD8FC409D8D964A0F /* cappuccino_pic_3_square.png */; };
+		790EFD5EF9FF4099AF0794B2 /* espresso_pic_1_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = E5593D2DD4804D7BBE165C76 /* espresso_pic_1_portrait.png */; };
+		E00F9ADC5AF94EFAB5A02DCF /* espresso_pic_2_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = FCC1ED98EC3F42558DFF3FDA /* espresso_pic_2_portrait.png */; };
+		8B122766AB9E48B19C9915FD /* espresso_pic_3_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = C44053AE49F84310B5EAE820 /* espresso_pic_3_portrait.png */; };
+		821E4B353DED4F3B8A5D6BA0 /* espresso_pic_1_square.png in Resources */ = {isa = PBXBuildFile; fileRef = F9C30DB454B043CABA43A90F /* espresso_pic_1_square.png */; };
+		B9DD72AF02A74ECF9766B47A /* espresso_pic_2_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 625AA1ABBA984178BA68F0C9 /* espresso_pic_2_square.png */; };
+		7C2F51926DDE4D72A167C0A7 /* espresso_pic_3_square.png in Resources */ = {isa = PBXBuildFile; fileRef = F7F88C38C7114101A5C65D2E /* espresso_pic_3_square.png */; };
+		810ED83F8BF54F5EA5BB4B3E /* excelsa_coffee_beans_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E5328266BB0422B9D035577 /* excelsa_coffee_beans_portrait.png */; };
+		271DB3A065754F878A08D534 /* excelsa_coffee_beans_square.png in Resources */ = {isa = PBXBuildFile; fileRef = B22D85E8F9BC46D78AAAA57D /* excelsa_coffee_beans_square.png */; };
+		5307C1FC00D148928F61685D /* latte_pic_1_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 850A24A945B2430DB9AA248F /* latte_pic_1_portrait.png */; };
+		8375FAD2E1844F3A91C0B332 /* latte_pic_2_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 38FED299C6094F9DAB6ADDDA /* latte_pic_2_portrait.png */; };
+		00009C396B9148989D8253C4 /* latte_pic_3_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 3B3D671FAF9D46058411C842 /* latte_pic_3_portrait.png */; };
+		F1E816174C834656BAE97E06 /* latte_pic_1_square.png in Resources */ = {isa = PBXBuildFile; fileRef = F4BCD114D53745C1834AAB52 /* latte_pic_1_square.png */; };
+		60BFFFCC3A5D4214A56C2B44 /* latte_pic_2_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 8C020AAE32454888A9687D1F /* latte_pic_2_square.png */; };
+		831137B372874AB4B432D5B8 /* latte_pic_3_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 4D51FBF0919840AD980C5E35 /* latte_pic_3_square.png */; };
+		8901078AE0CA46F790ED40C7 /* liberica_coffee_beans_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 73360A8642A44E579A0433C9 /* liberica_coffee_beans_portrait.png */; };
+		EDEB13939EAE45339D0209CA /* liberica_coffee_beans_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 01C0640031CE4C51A8A1641D /* liberica_coffee_beans_square.png */; };
+		8ED57D5865784B659E0110A7 /* macchiato_pic_1_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 02E23E795C934C93B67F2752 /* macchiato_pic_1_portrait.png */; };
+		80B6C9EFF7C14669B30A837C /* macchiato_pic_2_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = A67E342CB9544F7495C86B88 /* macchiato_pic_2_portrait.png */; };
+		7CA3A1A677544CA5B8E26E8E /* macchiato_pic_3_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 91508737A2D242B4BD93FA7F /* macchiato_pic_3_portrait.png */; };
+		1B5443B2F8444FBF9D9A65F6 /* macchiato_pic_1_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 8872BDE374994ECEA00124D4 /* macchiato_pic_1_square.png */; };
+		04295081531D47CCBE708073 /* macchiato_pic_2_square.png in Resources */ = {isa = PBXBuildFile; fileRef = FB71042EFF804C00AC47132D /* macchiato_pic_2_square.png */; };
+		DD31C4404CA243AA810EF132 /* macchiato_pic_3_square.png in Resources */ = {isa = PBXBuildFile; fileRef = 9721D837181E479FA1DB4D04 /* macchiato_pic_3_square.png */; };
+		CB783173F6E2432AB282B929 /* robusta_coffee_beans_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = 0E0E88071E9E46B89E2F0B4F /* robusta_coffee_beans_portrait.png */; };
+		C8ED1F94BDD94680BE2B0750 /* robusta_coffee_beans_square.png in Resources */ = {isa = PBXBuildFile; fileRef = EC111E0096A749B0A0513051 /* robusta_coffee_beans_square.png */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +82,64 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = CoffeeApp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = CoffeeApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		993ECD0B041E48529D9045D5 /* app_icons.ttf */ = {isa = PBXFileReference; name = "app_icons.ttf"; path = "../src/assets/fonts/app_icons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		DC2D8ABE778D41C3807490E4 /* Poppins-Black.ttf */ = {isa = PBXFileReference; name = "Poppins-Black.ttf"; path = "../src/assets/fonts/Poppins-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C4A097800FD14E71A5002387 /* Poppins-Bold.ttf */ = {isa = PBXFileReference; name = "Poppins-Bold.ttf"; path = "../src/assets/fonts/Poppins-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9D00FEC33F8F460D9FCE45A1 /* Poppins-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Poppins-ExtraBold.ttf"; path = "../src/assets/fonts/Poppins-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ACA2F09DFB2245C993D0551A /* Poppins-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Poppins-ExtraLight.ttf"; path = "../src/assets/fonts/Poppins-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		570FF867405D4E94B1788531 /* Poppins-Light.ttf */ = {isa = PBXFileReference; name = "Poppins-Light.ttf"; path = "../src/assets/fonts/Poppins-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		519000268C9D421A8CA0AA78 /* Poppins-Medium.ttf */ = {isa = PBXFileReference; name = "Poppins-Medium.ttf"; path = "../src/assets/fonts/Poppins-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		57C3C09FE85B4F2399AC7712 /* Poppins-Regular.ttf */ = {isa = PBXFileReference; name = "Poppins-Regular.ttf"; path = "../src/assets/fonts/Poppins-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3D1943B9F67B4A2793906F66 /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; name = "Poppins-SemiBold.ttf"; path = "../src/assets/fonts/Poppins-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BF9EE58E84F04694B21D7A1E /* Poppins-Thin.ttf */ = {isa = PBXFileReference; name = "Poppins-Thin.ttf"; path = "../src/assets/fonts/Poppins-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		38B57AED539146C696F95900 /* amazonpay.png */ = {isa = PBXFileReference; name = "amazonpay.png"; path = "../src/assets/app_images/amazonpay.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9F26FC9714E44EB0B2C6D063 /* applepay.png */ = {isa = PBXFileReference; name = "applepay.png"; path = "../src/assets/app_images/applepay.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		AB97E4ACFC23415CBA6EF702 /* avatar.png */ = {isa = PBXFileReference; name = "avatar.png"; path = "../src/assets/app_images/avatar.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		857DDF1008B543D8BC69A129 /* gpay.png */ = {isa = PBXFileReference; name = "gpay.png"; path = "../src/assets/app_images/gpay.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		196E1D25516349AF8F623121 /* americano_pic_1_portrait.png */ = {isa = PBXFileReference; name = "americano_pic_1_portrait.png"; path = "../src/assets/coffee_assets/americano/portrait/americano_pic_1_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F27F319F65EC43D0A2C7F3D3 /* americano_pic_2_portrait.png */ = {isa = PBXFileReference; name = "americano_pic_2_portrait.png"; path = "../src/assets/coffee_assets/americano/portrait/americano_pic_2_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		224F9A71ED87429F980ACD81 /* americano_pic_3_portrait.png */ = {isa = PBXFileReference; name = "americano_pic_3_portrait.png"; path = "../src/assets/coffee_assets/americano/portrait/americano_pic_3_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CB2445B33E80417A941CDD02 /* americano_pic_1_square.png */ = {isa = PBXFileReference; name = "americano_pic_1_square.png"; path = "../src/assets/coffee_assets/americano/square/americano_pic_1_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		645B28615BB14DD79DDF95BB /* americano_pic_2_square.png */ = {isa = PBXFileReference; name = "americano_pic_2_square.png"; path = "../src/assets/coffee_assets/americano/square/americano_pic_2_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E999223B30CF465BB1E9B7AE /* americano_pic_3_square.png */ = {isa = PBXFileReference; name = "americano_pic_3_square.png"; path = "../src/assets/coffee_assets/americano/square/americano_pic_3_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F0890B0B4DBD4B3098DB3C6F /* arabica_coffee_beans_portrait.png */ = {isa = PBXFileReference; name = "arabica_coffee_beans_portrait.png"; path = "../src/assets/coffee_assets/arabica_coffee_beans/arabica_coffee_beans_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2F4BF329622E4285938F6E30 /* arabica_coffee_beans_square.png */ = {isa = PBXFileReference; name = "arabica_coffee_beans_square.png"; path = "../src/assets/coffee_assets/arabica_coffee_beans/arabica_coffee_beans_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F97D486CDEBD4D9D98410842 /* black_coffee_pic_1_portrait.png */ = {isa = PBXFileReference; name = "black_coffee_pic_1_portrait.png"; path = "../src/assets/coffee_assets/black_coffee/portrait/black_coffee_pic_1_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5C8B2EA243B34A869C75C380 /* black_coffee_pic_2_portrait.png */ = {isa = PBXFileReference; name = "black_coffee_pic_2_portrait.png"; path = "../src/assets/coffee_assets/black_coffee/portrait/black_coffee_pic_2_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D1B933FC24FC443F8F361E4C /* black_coffee_pic_3_portrait.png */ = {isa = PBXFileReference; name = "black_coffee_pic_3_portrait.png"; path = "../src/assets/coffee_assets/black_coffee/portrait/black_coffee_pic_3_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		06A6F433B85644D3A0405B7D /* black_coffee_pic_1_square.png */ = {isa = PBXFileReference; name = "black_coffee_pic_1_square.png"; path = "../src/assets/coffee_assets/black_coffee/square/black_coffee_pic_1_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BA368D9881F146A5B983463D /* black_coffee_pic_2_square.png */ = {isa = PBXFileReference; name = "black_coffee_pic_2_square.png"; path = "../src/assets/coffee_assets/black_coffee/square/black_coffee_pic_2_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		626816FF88BA443FA463C08D /* black_coffee_pic_3_square.png */ = {isa = PBXFileReference; name = "black_coffee_pic_3_square.png"; path = "../src/assets/coffee_assets/black_coffee/square/black_coffee_pic_3_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3F0AC1CB39AD4F04997731F4 /* cappuccino_pic_1_portrait.png */ = {isa = PBXFileReference; name = "cappuccino_pic_1_portrait.png"; path = "../src/assets/coffee_assets/cappuccino/portrait/cappuccino_pic_1_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FC3DCFFECFCD45B797CB8652 /* cappuccino_pic_2_portrait.png */ = {isa = PBXFileReference; name = "cappuccino_pic_2_portrait.png"; path = "../src/assets/coffee_assets/cappuccino/portrait/cappuccino_pic_2_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9985DB6E9BFE4B66B2AC4800 /* cappuccino_pic_3_portrait.png */ = {isa = PBXFileReference; name = "cappuccino_pic_3_portrait.png"; path = "../src/assets/coffee_assets/cappuccino/portrait/cappuccino_pic_3_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D3FC88C95F914452BC4757E7 /* cappuccino_pic_1_square.png */ = {isa = PBXFileReference; name = "cappuccino_pic_1_square.png"; path = "../src/assets/coffee_assets/cappuccino/square/cappuccino_pic_1_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		72366C90A2704F1FB89E1CBD /* cappuccino_pic_2_square.png */ = {isa = PBXFileReference; name = "cappuccino_pic_2_square.png"; path = "../src/assets/coffee_assets/cappuccino/square/cappuccino_pic_2_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9C6D9E3DD8FC409D8D964A0F /* cappuccino_pic_3_square.png */ = {isa = PBXFileReference; name = "cappuccino_pic_3_square.png"; path = "../src/assets/coffee_assets/cappuccino/square/cappuccino_pic_3_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E5593D2DD4804D7BBE165C76 /* espresso_pic_1_portrait.png */ = {isa = PBXFileReference; name = "espresso_pic_1_portrait.png"; path = "../src/assets/coffee_assets/espresso/portrait/espresso_pic_1_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FCC1ED98EC3F42558DFF3FDA /* espresso_pic_2_portrait.png */ = {isa = PBXFileReference; name = "espresso_pic_2_portrait.png"; path = "../src/assets/coffee_assets/espresso/portrait/espresso_pic_2_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C44053AE49F84310B5EAE820 /* espresso_pic_3_portrait.png */ = {isa = PBXFileReference; name = "espresso_pic_3_portrait.png"; path = "../src/assets/coffee_assets/espresso/portrait/espresso_pic_3_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F9C30DB454B043CABA43A90F /* espresso_pic_1_square.png */ = {isa = PBXFileReference; name = "espresso_pic_1_square.png"; path = "../src/assets/coffee_assets/espresso/square/espresso_pic_1_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		625AA1ABBA984178BA68F0C9 /* espresso_pic_2_square.png */ = {isa = PBXFileReference; name = "espresso_pic_2_square.png"; path = "../src/assets/coffee_assets/espresso/square/espresso_pic_2_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F7F88C38C7114101A5C65D2E /* espresso_pic_3_square.png */ = {isa = PBXFileReference; name = "espresso_pic_3_square.png"; path = "../src/assets/coffee_assets/espresso/square/espresso_pic_3_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6E5328266BB0422B9D035577 /* excelsa_coffee_beans_portrait.png */ = {isa = PBXFileReference; name = "excelsa_coffee_beans_portrait.png"; path = "../src/assets/coffee_assets/excelsa_coffee_beans/excelsa_coffee_beans_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B22D85E8F9BC46D78AAAA57D /* excelsa_coffee_beans_square.png */ = {isa = PBXFileReference; name = "excelsa_coffee_beans_square.png"; path = "../src/assets/coffee_assets/excelsa_coffee_beans/excelsa_coffee_beans_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		850A24A945B2430DB9AA248F /* latte_pic_1_portrait.png */ = {isa = PBXFileReference; name = "latte_pic_1_portrait.png"; path = "../src/assets/coffee_assets/latte/portrait/latte_pic_1_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		38FED299C6094F9DAB6ADDDA /* latte_pic_2_portrait.png */ = {isa = PBXFileReference; name = "latte_pic_2_portrait.png"; path = "../src/assets/coffee_assets/latte/portrait/latte_pic_2_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3B3D671FAF9D46058411C842 /* latte_pic_3_portrait.png */ = {isa = PBXFileReference; name = "latte_pic_3_portrait.png"; path = "../src/assets/coffee_assets/latte/portrait/latte_pic_3_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F4BCD114D53745C1834AAB52 /* latte_pic_1_square.png */ = {isa = PBXFileReference; name = "latte_pic_1_square.png"; path = "../src/assets/coffee_assets/latte/square/latte_pic_1_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8C020AAE32454888A9687D1F /* latte_pic_2_square.png */ = {isa = PBXFileReference; name = "latte_pic_2_square.png"; path = "../src/assets/coffee_assets/latte/square/latte_pic_2_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4D51FBF0919840AD980C5E35 /* latte_pic_3_square.png */ = {isa = PBXFileReference; name = "latte_pic_3_square.png"; path = "../src/assets/coffee_assets/latte/square/latte_pic_3_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		73360A8642A44E579A0433C9 /* liberica_coffee_beans_portrait.png */ = {isa = PBXFileReference; name = "liberica_coffee_beans_portrait.png"; path = "../src/assets/coffee_assets/liberica_coffee_beans/liberica_coffee_beans_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		01C0640031CE4C51A8A1641D /* liberica_coffee_beans_square.png */ = {isa = PBXFileReference; name = "liberica_coffee_beans_square.png"; path = "../src/assets/coffee_assets/liberica_coffee_beans/liberica_coffee_beans_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		02E23E795C934C93B67F2752 /* macchiato_pic_1_portrait.png */ = {isa = PBXFileReference; name = "macchiato_pic_1_portrait.png"; path = "../src/assets/coffee_assets/macchiato/portrait/macchiato_pic_1_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A67E342CB9544F7495C86B88 /* macchiato_pic_2_portrait.png */ = {isa = PBXFileReference; name = "macchiato_pic_2_portrait.png"; path = "../src/assets/coffee_assets/macchiato/portrait/macchiato_pic_2_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		91508737A2D242B4BD93FA7F /* macchiato_pic_3_portrait.png */ = {isa = PBXFileReference; name = "macchiato_pic_3_portrait.png"; path = "../src/assets/coffee_assets/macchiato/portrait/macchiato_pic_3_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8872BDE374994ECEA00124D4 /* macchiato_pic_1_square.png */ = {isa = PBXFileReference; name = "macchiato_pic_1_square.png"; path = "../src/assets/coffee_assets/macchiato/square/macchiato_pic_1_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FB71042EFF804C00AC47132D /* macchiato_pic_2_square.png */ = {isa = PBXFileReference; name = "macchiato_pic_2_square.png"; path = "../src/assets/coffee_assets/macchiato/square/macchiato_pic_2_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9721D837181E479FA1DB4D04 /* macchiato_pic_3_square.png */ = {isa = PBXFileReference; name = "macchiato_pic_3_square.png"; path = "../src/assets/coffee_assets/macchiato/square/macchiato_pic_3_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0E0E88071E9E46B89E2F0B4F /* robusta_coffee_beans_portrait.png */ = {isa = PBXFileReference; name = "robusta_coffee_beans_portrait.png"; path = "../src/assets/coffee_assets/robusta_coffee_beans/robusta_coffee_beans_portrait.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EC111E0096A749B0A0513051 /* robusta_coffee_beans_square.png */ = {isa = PBXFileReference; name = "robusta_coffee_beans_square.png"; path = "../src/assets/coffee_assets/robusta_coffee_beans/robusta_coffee_beans_square.png"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +190,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				871971D5F68B49BE8DB21E24 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +213,72 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		871971D5F68B49BE8DB21E24 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				993ECD0B041E48529D9045D5 /* app_icons.ttf */,
+				DC2D8ABE778D41C3807490E4 /* Poppins-Black.ttf */,
+				C4A097800FD14E71A5002387 /* Poppins-Bold.ttf */,
+				9D00FEC33F8F460D9FCE45A1 /* Poppins-ExtraBold.ttf */,
+				ACA2F09DFB2245C993D0551A /* Poppins-ExtraLight.ttf */,
+				570FF867405D4E94B1788531 /* Poppins-Light.ttf */,
+				519000268C9D421A8CA0AA78 /* Poppins-Medium.ttf */,
+				57C3C09FE85B4F2399AC7712 /* Poppins-Regular.ttf */,
+				3D1943B9F67B4A2793906F66 /* Poppins-SemiBold.ttf */,
+				BF9EE58E84F04694B21D7A1E /* Poppins-Thin.ttf */,
+				38B57AED539146C696F95900 /* amazonpay.png */,
+				9F26FC9714E44EB0B2C6D063 /* applepay.png */,
+				AB97E4ACFC23415CBA6EF702 /* avatar.png */,
+				857DDF1008B543D8BC69A129 /* gpay.png */,
+				196E1D25516349AF8F623121 /* americano_pic_1_portrait.png */,
+				F27F319F65EC43D0A2C7F3D3 /* americano_pic_2_portrait.png */,
+				224F9A71ED87429F980ACD81 /* americano_pic_3_portrait.png */,
+				CB2445B33E80417A941CDD02 /* americano_pic_1_square.png */,
+				645B28615BB14DD79DDF95BB /* americano_pic_2_square.png */,
+				E999223B30CF465BB1E9B7AE /* americano_pic_3_square.png */,
+				F0890B0B4DBD4B3098DB3C6F /* arabica_coffee_beans_portrait.png */,
+				2F4BF329622E4285938F6E30 /* arabica_coffee_beans_square.png */,
+				F97D486CDEBD4D9D98410842 /* black_coffee_pic_1_portrait.png */,
+				5C8B2EA243B34A869C75C380 /* black_coffee_pic_2_portrait.png */,
+				D1B933FC24FC443F8F361E4C /* black_coffee_pic_3_portrait.png */,
+				06A6F433B85644D3A0405B7D /* black_coffee_pic_1_square.png */,
+				BA368D9881F146A5B983463D /* black_coffee_pic_2_square.png */,
+				626816FF88BA443FA463C08D /* black_coffee_pic_3_square.png */,
+				3F0AC1CB39AD4F04997731F4 /* cappuccino_pic_1_portrait.png */,
+				FC3DCFFECFCD45B797CB8652 /* cappuccino_pic_2_portrait.png */,
+				9985DB6E9BFE4B66B2AC4800 /* cappuccino_pic_3_portrait.png */,
+				D3FC88C95F914452BC4757E7 /* cappuccino_pic_1_square.png */,
+				72366C90A2704F1FB89E1CBD /* cappuccino_pic_2_square.png */,
+				9C6D9E3DD8FC409D8D964A0F /* cappuccino_pic_3_square.png */,
+				E5593D2DD4804D7BBE165C76 /* espresso_pic_1_portrait.png */,
+				FCC1ED98EC3F42558DFF3FDA /* espresso_pic_2_portrait.png */,
+				C44053AE49F84310B5EAE820 /* espresso_pic_3_portrait.png */,
+				F9C30DB454B043CABA43A90F /* espresso_pic_1_square.png */,
+				625AA1ABBA984178BA68F0C9 /* espresso_pic_2_square.png */,
+				F7F88C38C7114101A5C65D2E /* espresso_pic_3_square.png */,
+				6E5328266BB0422B9D035577 /* excelsa_coffee_beans_portrait.png */,
+				B22D85E8F9BC46D78AAAA57D /* excelsa_coffee_beans_square.png */,
+				850A24A945B2430DB9AA248F /* latte_pic_1_portrait.png */,
+				38FED299C6094F9DAB6ADDDA /* latte_pic_2_portrait.png */,
+				3B3D671FAF9D46058411C842 /* latte_pic_3_portrait.png */,
+				F4BCD114D53745C1834AAB52 /* latte_pic_1_square.png */,
+				8C020AAE32454888A9687D1F /* latte_pic_2_square.png */,
+				4D51FBF0919840AD980C5E35 /* latte_pic_3_square.png */,
+				73360A8642A44E579A0433C9 /* liberica_coffee_beans_portrait.png */,
+				01C0640031CE4C51A8A1641D /* liberica_coffee_beans_square.png */,
+				02E23E795C934C93B67F2752 /* macchiato_pic_1_portrait.png */,
+				A67E342CB9544F7495C86B88 /* macchiato_pic_2_portrait.png */,
+				91508737A2D242B4BD93FA7F /* macchiato_pic_3_portrait.png */,
+				8872BDE374994ECEA00124D4 /* macchiato_pic_1_square.png */,
+				FB71042EFF804C00AC47132D /* macchiato_pic_2_square.png */,
+				9721D837181E479FA1DB4D04 /* macchiato_pic_3_square.png */,
+				0E0E88071E9E46B89E2F0B4F /* robusta_coffee_beans_portrait.png */,
+				EC111E0096A749B0A0513051 /* robusta_coffee_beans_square.png */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +342,64 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				35FC22E739EF4391AF519C12 /* app_icons.ttf in Resources */,
+				3F07593E76E440038A740396 /* Poppins-Black.ttf in Resources */,
+				0E52C1F716D6423D9CABAA34 /* Poppins-Bold.ttf in Resources */,
+				B60ED0F62C794E9ABF6641C7 /* Poppins-ExtraBold.ttf in Resources */,
+				B9484A72BE294E369BAD7FFE /* Poppins-ExtraLight.ttf in Resources */,
+				419FBEBEFCFB44B899800A16 /* Poppins-Light.ttf in Resources */,
+				D8937F2EBF6D419E910B8BA3 /* Poppins-Medium.ttf in Resources */,
+				293B1B832F084D7A8ADBFBFE /* Poppins-Regular.ttf in Resources */,
+				171FF95ABB4E4738ABAE5280 /* Poppins-SemiBold.ttf in Resources */,
+				1808220C7C13491E8DFF57AA /* Poppins-Thin.ttf in Resources */,
+				07B947E14DC541BBAA8A005E /* amazonpay.png in Resources */,
+				D167786E337A4017B50AB6DA /* applepay.png in Resources */,
+				F520342D014A4AC495BC5D60 /* avatar.png in Resources */,
+				5023202AD60B49C79984EC8D /* gpay.png in Resources */,
+				68B8468479CA4D73BA829404 /* americano_pic_1_portrait.png in Resources */,
+				F4C5180EA1274D9E89981395 /* americano_pic_2_portrait.png in Resources */,
+				ED4A3EB4506E44C3838D5983 /* americano_pic_3_portrait.png in Resources */,
+				61A1771037834377875C8D30 /* americano_pic_1_square.png in Resources */,
+				0C2DD1979A3345A4BAC08CAE /* americano_pic_2_square.png in Resources */,
+				5CA977C8747D441DA60F0B3A /* americano_pic_3_square.png in Resources */,
+				6C61CA4802B14343BA3DAA9A /* arabica_coffee_beans_portrait.png in Resources */,
+				160B767914AD4716AB2EE2A8 /* arabica_coffee_beans_square.png in Resources */,
+				1E8ACC5042084C869CC5F03F /* black_coffee_pic_1_portrait.png in Resources */,
+				131DAD3C5CFC443496576DCC /* black_coffee_pic_2_portrait.png in Resources */,
+				349CA25C332442C1B9D3E653 /* black_coffee_pic_3_portrait.png in Resources */,
+				80587C4184C1410C8C66D048 /* black_coffee_pic_1_square.png in Resources */,
+				87354554B39A4A5F9AC04C88 /* black_coffee_pic_2_square.png in Resources */,
+				D78C3A5B7523417FA2772817 /* black_coffee_pic_3_square.png in Resources */,
+				E446A7F240234DD385BB275D /* cappuccino_pic_1_portrait.png in Resources */,
+				74ED5FBF6BB0446794C53994 /* cappuccino_pic_2_portrait.png in Resources */,
+				7C6EEB24B65349ED8F355E45 /* cappuccino_pic_3_portrait.png in Resources */,
+				EAA951ED672B48B6924D6957 /* cappuccino_pic_1_square.png in Resources */,
+				CC29C3168A9242EABC2171AB /* cappuccino_pic_2_square.png in Resources */,
+				3D560EF30DC84DDF81EF849B /* cappuccino_pic_3_square.png in Resources */,
+				790EFD5EF9FF4099AF0794B2 /* espresso_pic_1_portrait.png in Resources */,
+				E00F9ADC5AF94EFAB5A02DCF /* espresso_pic_2_portrait.png in Resources */,
+				8B122766AB9E48B19C9915FD /* espresso_pic_3_portrait.png in Resources */,
+				821E4B353DED4F3B8A5D6BA0 /* espresso_pic_1_square.png in Resources */,
+				B9DD72AF02A74ECF9766B47A /* espresso_pic_2_square.png in Resources */,
+				7C2F51926DDE4D72A167C0A7 /* espresso_pic_3_square.png in Resources */,
+				810ED83F8BF54F5EA5BB4B3E /* excelsa_coffee_beans_portrait.png in Resources */,
+				271DB3A065754F878A08D534 /* excelsa_coffee_beans_square.png in Resources */,
+				5307C1FC00D148928F61685D /* latte_pic_1_portrait.png in Resources */,
+				8375FAD2E1844F3A91C0B332 /* latte_pic_2_portrait.png in Resources */,
+				00009C396B9148989D8253C4 /* latte_pic_3_portrait.png in Resources */,
+				F1E816174C834656BAE97E06 /* latte_pic_1_square.png in Resources */,
+				60BFFFCC3A5D4214A56C2B44 /* latte_pic_2_square.png in Resources */,
+				831137B372874AB4B432D5B8 /* latte_pic_3_square.png in Resources */,
+				8901078AE0CA46F790ED40C7 /* liberica_coffee_beans_portrait.png in Resources */,
+				EDEB13939EAE45339D0209CA /* liberica_coffee_beans_square.png in Resources */,
+				8ED57D5865784B659E0110A7 /* macchiato_pic_1_portrait.png in Resources */,
+				80B6C9EFF7C14669B30A837C /* macchiato_pic_2_portrait.png in Resources */,
+				7CA3A1A677544CA5B8E26E8E /* macchiato_pic_3_portrait.png in Resources */,
+				1B5443B2F8444FBF9D9A65F6 /* macchiato_pic_1_square.png in Resources */,
+				04295081531D47CCBE708073 /* macchiato_pic_2_square.png in Resources */,
+				DD31C4404CA243AA810EF132 /* macchiato_pic_3_square.png in Resources */,
+				CB783173F6E2432AB282B929 /* robusta_coffee_beans_portrait.png in Resources */,
+				C8ED1F94BDD94680BE2B0750 /* robusta_coffee_beans_square.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
